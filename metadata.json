@@ -1,0 +1,8 @@
+{
+  "name": "Campus Connect",
+  "description": "A comprehensive college utility application for students, faculty, and administration to manage notices, resources, lost & found, and feedback with AI-powered assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
